@@ -114,7 +114,7 @@ function remainder(x, y) {
 
 let num_x = 5;
 let num_y = 3;
-let amari = (num_x, num_y);
+let amari = remainder(num_x, num_y);
 
 console.log(num_x + 'を' + num_y + 'で割った余りは' + amari + 'です。');
 
@@ -135,9 +135,9 @@ let random  = Math.floor(Math.random() * 10);
 console.log(random);
 
 
-//Q2-1*
+//Q2-1
 
-let greet = setTimeout(function () {
+let greet1 = setTimeout(function () {
   console.log('Hello World');
 }, 3000);
 
@@ -166,7 +166,7 @@ if (num === 0) {
 }
 
 
-// //Q4//
+//Q4
 
 for (numbers = [];
   numbers.length < 100;
@@ -176,7 +176,7 @@ for (numbers = [];
 }
 
 
-//Q5//
+//Q5
 
 let mixed = [4, '2', 5, '8', '9', 0, 1];
 
